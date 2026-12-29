@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "myski": {
+      "type": "streamable-http",
+      "url": "https://myski.ski/skiservice/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://myski.ski/oauth/authorize",
+            "tokenUrl": "https://myski.ski/oauth/token",
+            "registrationUrl": "https://myski.ski/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "reports:read",
+              "turns:read"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
