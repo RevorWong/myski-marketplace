@@ -1,0 +1,20 @@
+{
+  "name": "myski-marketplace",
+  "interface": {
+    "displayName": "MySki"
+  },
+  "plugins": [
+    {
+      "name": "myski",
+      "source": {
+        "source": "local",
+        "path": "./plugins/myski"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Lifestyle"
+    }
+  ]
+}
