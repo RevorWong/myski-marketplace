@@ -1,12 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "myski",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect to MySki to read your ski reports and turn data.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "MySki",
+        "logo": "./logo.jpg",
+        "composerIcon": "./logo.jpg",
         "shortDescription": "查看滑雪报告和转弯数据",
         "defaultPrompt": "查看我最近一次滑雪报告，列出可用的转弯数据。"
       }
